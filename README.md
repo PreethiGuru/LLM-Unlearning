@@ -1,5 +1,7 @@
 # Pseudo-Inverse Prefix Tuning (PI-Prefix) for Effective Unlearning in LLMs  
 
+**Paper:** [Pseudo-Inverse Prefix Tuning for Effective Unlearning in LLMs](https://dl.acm.org/doi/10.1145/3746252.3760939), CIKM 2025 (ACM).
+
 [![Python](https://img.shields.io/badge/python-3.10+-blue.svg)]() [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)]()  
 
 ## 📌 Overview  
